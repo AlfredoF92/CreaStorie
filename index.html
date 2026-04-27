@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CreaStorie</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>CreaStorie</h1>
+    <p>Gestisci storie e frasi con traduzione in due lingue.</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Nuova storia</h2>
+      <form id="story-form" class="stack">
+        <label>
+          Titolo
+          <input id="title" type="text" required />
+        </label>
+
+        <label>
+          Trama
+          <textarea id="plot" rows="3" required></textarea>
+        </label>
+
+        <div class="row">
+          <label>
+            Lingua originale
+            <select id="original-language" required></select>
+          </label>
+
+          <label>
+            Lingua traduzione
+            <select id="target-language" required></select>
+          </label>
+        </div>
+
+        <button type="submit">Crea storia</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Le tue storie</h2>
+      <div id="stories-list" class="stack"></div>
+    </section>
+
+    <section class="panel hidden" id="story-detail-panel">
+      <h2>Dettaglio storia</h2>
+      <article id="story-detail"></article>
+
+      <h3>Aggiungi frase</h3>
+      <form id="sentence-form" class="stack">
+        <label>
+          Frase originale
+          <textarea id="original-sentence" rows="2" required></textarea>
+        </label>
+
+        <label>
+          Frase tradotta
+          <textarea id="translated-sentence" rows="2" required></textarea>
+        </label>
+
+        <button type="submit">Aggiungi frase</button>
+      </form>
+
+      <h3>Frasi salvate</h3>
+      <div id="sentences-list" class="stack"></div>
+    </section>
+  </main>
+
+  <template id="story-card-template">
+    <article class="story-card">
+      <h3 class="story-title"></h3>
+      <p class="story-plot"></p>
+      <p class="story-lang"></p>
+      <div class="row">
+        <button class="open-story">Apri</button>
+        <button class="danger delete-story">Elimina</button>
+      </div>
+    </article>
+  </template>
+
+  <template id="sentence-card-template">
+    <article class="sentence-card">
+      <p class="sentence-original"></p>
+      <p class="sentence-translation"></p>
+      <button class="danger delete-sentence">Elimina frase</button>
+    </article>
+  </template>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

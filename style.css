@@ -1,0 +1,89 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: #13243a;
+  background: #f3f6fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0 1rem 2rem;
+}
+
+header {
+  text-align: center;
+  padding: 1.5rem 0 1rem;
+}
+
+main {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+.panel {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.stack {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+label {
+  display: grid;
+  gap: 0.25rem;
+  flex: 1;
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #cdd7e3;
+}
+
+button {
+  border: none;
+  background: #2c6bed;
+  color: #fff;
+  cursor: pointer;
+}
+
+button.danger {
+  background: #d83c3c;
+}
+
+.story-card,
+.sentence-card {
+  border: 1px solid #d7e0eb;
+  border-radius: 10px;
+  padding: 0.75rem;
+}
+
+.sentence-original {
+  font-weight: 600;
+}
+
+.sentence-translation {
+  color: #30445f;
+}
+
+.hidden {
+  display: none;
+}
